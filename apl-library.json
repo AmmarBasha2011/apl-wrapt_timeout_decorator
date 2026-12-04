@@ -1,0 +1,20 @@
+{
+  "name": "wrapt_timeout_decorator",
+  "package": "wrapt_timeout_decorator",
+  "version": "1.0.0",
+  "title": "مكتبة wrapt_timeout_decorator — مكتبة wrapt_timeout_decorator للغة APL للغة APL",
+  "description": "مكتبة wrapt_timeout_decorator للغة APL. كلمات عربية للغة APL تلف حزمة wrapt_timeout_decorator.",
+  "entry": "wrapt_timeout_decorator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wrapt_timeout_decorator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wrapt_timeout_decorator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wrapt_timeout_decorator"
+}
