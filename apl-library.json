@@ -3,7 +3,7 @@
  "package": "wrapt_timeout_decorator",
  "version": "1.0.0",
  "title": "مكتبة wrapt_timeout_decorator للغة APL",
- "description": "مكتبة wrapt_timeout_decorator للغة APL. كلمات عربية للغة APL تلف حزمة wrapt_timeout_decorator.",
+ "description": "تحديد مهلة تنفيذ للدوال بمزيّن بأسماء عربية: العمليات والمهل.",
  "entry": "wrapt_timeout_decorator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
